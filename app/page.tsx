@@ -61,6 +61,14 @@ function PageContent() {
   return (
     <main className="min-h-screen bg-white text-gray-900 flex flex-col items-center p-6">
       <header className="w-full max-w-3xl text-center py-12">
+        <div className="absolute top-4 right-4 md:top-8 md:right-8 flex space-x-2">
+          <Link href="/login" className="px-4 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition">
+            Login
+          </Link>
+          <Link href="/signup" className="px-4 py-2 bg-green-600 text-white rounded-lg hover:bg-green-700 transition">
+            Sign Up
+          </Link>
+        </div>
         <h1 className="text-4xl font-bold mb-2">🛍️ ShopPilot</h1>
         <p className="text-lg text-gray-600 mb-4">Create your Shopify store instantly!</p>
       </header>
